@@ -544,7 +544,7 @@ section { position: relative; }
   background: linear-gradient(150deg, var(--navy) 0%, var(--teal) 130%);
   box-shadow: var(--shadow);
 }
-.about-visual svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.about-visual img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; display: block; }
 .storefront-glow { animation: storeGlow 3.4s ease-in-out infinite; }
 @keyframes storeGlow {
   0%, 100% { opacity: 0.55; }
@@ -1051,7 +1051,7 @@ section { position: relative; }
 /* ===== Responsive ===== */
 @media (max-width: 980px) {
   .about-grid, .visit-grid, .contact-grid { grid-template-columns: 1fr; }
-  .about-visual { order: -1; aspect-ratio: 16/9; }
+  .about-visual { order: -1; aspect-ratio: 4/3; }
   .why-grid, .product-grid { grid-template-columns: repeat(2, 1fr); }
   .gallery-grid { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 210px; }
   .gallery-item.wide { grid-column: span 1; }
