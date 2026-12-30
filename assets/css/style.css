@@ -751,6 +751,42 @@ section { position: relative; }
 .frost-sparkle { animation: sparkleTwinkle 2.4s ease-in-out infinite; transform-origin: center; }
 .frost-sparkle:nth-child(2n) { animation-delay: -1.2s; }
 
+/* ===== Reviews ===== */
+.reviews { background: linear-gradient(150deg, var(--navy-deep) 0%, var(--navy) 55%, var(--navy-mid) 100%); }
+.reviews .section-head { margin-bottom: 48px; }
+.reviews .section-head h2 { color: #fff; margin-bottom: 0; }
+.reviews .section-head h2::after {
+  content: "";
+  display: block;
+  width: 56px;
+  height: 2px;
+  margin: 18px auto 0;
+  background: var(--gold);
+}
+.review-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+.review-card {
+  background: var(--cream);
+  border-radius: var(--radius);
+  padding: 40px 30px;
+  text-align: center;
+  box-shadow: var(--shadow);
+  transition: transform 0.35s ease;
+}
+.review-card.in-view:hover { transform: translateY(-6px); }
+.review-stars {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  margin-bottom: 20px;
+  color: var(--gold);
+}
+.review-stars svg { width: 24px; height: 24px; }
+.review-card p { margin: 0; font-size: 1.05rem; color: var(--ink); }
+
 /* ===== Visit Us ===== */
 .visit { background: #fff; }
 .visit-grid {
@@ -1041,6 +1077,7 @@ section { position: relative; }
   .about-grid, .visit-grid, .contact-grid { grid-template-columns: 1fr; }
   .about-visual { order: -1; aspect-ratio: 4/3; }
   .why-grid, .product-grid { grid-template-columns: repeat(2, 1fr); }
+  .review-grid { grid-template-columns: 1fr; max-width: 560px; margin: 0 auto; }
   .gallery-grid { grid-template-columns: repeat(2, 1fr); }
   .footer-grid { grid-template-columns: 1fr; gap: 34px; }
   .cursor-glow { display: none; }
